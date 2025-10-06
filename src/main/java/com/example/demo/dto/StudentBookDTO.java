@@ -1,7 +1,5 @@
 package com.example.demo.dto;
 
-import com.example.demo.entity.Book;
-import com.example.demo.entity.Student;
 import com.fasterxml.jackson.annotation.JsonProperty;
 import lombok.Data;
 import lombok.Getter;
@@ -25,13 +23,7 @@ public class StudentBookDTO {
     private String genre;
 
 
-//    public Long getBookId() {
-//        return this.bookId;
-//    }
-//
-//    public void setBookId(Long bookId) {
-//        this.bookId = bookId;
-//    }
+
 public String getName() {
     return name; }
     public Long getDob() {

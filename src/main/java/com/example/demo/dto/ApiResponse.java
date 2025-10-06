@@ -1,10 +1,5 @@
 package com.example.demo.dto;
 
-import lombok.AllArgsConstructor;
-import lombok.Data;
-import lombok.Setter;
-import lombok.Getter;
-
 public class ApiResponse<T> {
 //    @Setter
 //    @Getter

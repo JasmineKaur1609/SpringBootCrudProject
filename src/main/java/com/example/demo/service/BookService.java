@@ -83,26 +83,3 @@ public class BookService {
 
    
 
-//        public Optional<Book> getBookById(Long id) {
-//            return bookRepository.findById(Math.toIntExact(id));
-//        }
-//
-//        // Update
-//        public Book updateBook(Book book) {
-//            if (bookRepository.existsById(book.getId())) {
-//                return bookRepository.save(book);
-//            } else {
-//                throw new RuntimeException("Book not found with id: " + book.getId());
-//            }
-//        }
-//
-//        // Delete
-//        public boolean deleteBook(Long id) {
-//            if (bookRepository.existsById(Math.toIntExact(id))) {
-//                bookRepository.deleteById(Math.toIntExact(id));
-//                return true;
-//            }
-//            return false;
-//        }
-//    }
-//}

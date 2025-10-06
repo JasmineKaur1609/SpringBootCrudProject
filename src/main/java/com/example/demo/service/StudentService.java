@@ -1,7 +1,6 @@
 package com.example.demo.service;
 
-//import com.example.demo.dto.StudentBookDTO;
-//import com.example.demo.entity.Book;
+
 import com.example.demo.dto.StudentBookDTO;
 import com.example.demo.entity.Book;
 import com.example.demo.entity.Student;
@@ -27,11 +26,7 @@ public class StudentService {
         if (dto.getBookId() == null) {
             return "Error:BookId cannot be null.";
         }
-//        boolean exists = bookRepository.existsByBookId(dto.getBookId());
-//
-//        if (!exists) {
-//            return "Error: Book with ID " + dto.getBookId() + " does not exist.";
-//        }
+
         Book book = bookRepository.findById(dto.getBookId())
                 .orElseThrow(() -> new RuntimeException("Book with ID " + dto.getBookId() + " does not exist."));
 
